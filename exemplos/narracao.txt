@@ -1,0 +1,4 @@
+# cena 1
+Essa viga tem seis metros e aguenta duas cargas.
+# cena 2
+Onde o momento é máximo? O cortante responde.
